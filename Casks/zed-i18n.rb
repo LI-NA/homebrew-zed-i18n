@@ -1,7 +1,7 @@
 cask "zed-i18n" do
   arch arm: "aarch64", intel: "x86_64"
-  version "1.32.0,2"
-  sha256 arm: "8a6eb6fe80ef2e49a508a9420113d45c458269633bf1dc065f9e8975d5af94ae", intel: "f7c0ad3d870bfeccba01fe4be1c1e9c09e3ad5524f8c1e66917ddc569f16a81c", arm64_linux: "162ccc6bda79f3802fe5a48a3bd0aba55f22c74004d5d016c7c1a4cc1ec47b28", x86_64_linux: "437fbc31954efc3332e2fe277122b145e45330b5d6d1ada1e29252e0db57fbf3"
+  version "1.33.0,1"
+  sha256 arm: "007089a32cf227af69f418b86a0dee51c2cd72b5a9725941e163ae274c3f19af", intel: "ee1c90441e3b0b7f841d463199227ad23918c5159fcf303fce59b72353dcbe0c", arm64_linux: "92b1e704827a3974cffe6708c0a8b650f60613e79d6681f30c963cd84f7ce4eb", x86_64_linux: "09fe44b650f6038a20bca06b811a53f0f8598c5e516cfc4db4ac4cf0a399ec71"
 
   on_macos do
     url "https://github.com/LI-NA/zed-i18n/releases/download/v#{version.csv.first}-i18n.#{version.csv.second}/Zed-i18n-macos-#{arch}.dmg"
